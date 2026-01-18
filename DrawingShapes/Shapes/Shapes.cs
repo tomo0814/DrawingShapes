@@ -33,8 +33,6 @@ class Shapes
         _Size = DEFAULT_SHAPE_SIZE;
     }
 
-    public IReadOnlyList<IShape> Shapes => _Shapes;
-
     // 図形を追加する
     public void AddShape(int ShapeIdx, Point centor)
     {
